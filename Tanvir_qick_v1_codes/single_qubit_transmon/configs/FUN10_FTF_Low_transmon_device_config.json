@@ -1,0 +1,37 @@
+{
+    "hw_cfg": {
+        "ro_ch": 0,
+        "ro_ch_nqz": 1,
+        "qubit_ch": 3,
+        "qubit_ch_nqz": 1,
+        "output_ch": [
+            0
+        ],
+        "qubit2_ch": 2,
+        "qubit2_ch_nqz": 1
+    },
+    "readout_cfg": {
+        "ro_length": 2000,
+        "ro_adc_length": 1500,
+        "f_res": 44.5,
+        "ro_phase": 4077539355,
+        "adc_trig_offset": 175,
+        "ro_gain": 4000,
+        "threshold": -1.85,
+        "ar_delay": 3
+    },
+    "qubit_cfg": {
+        "pulse_type": "drag",
+        "sigma": 20,
+        "pi_gain": 8950,
+        "pi2_gain": 4475,
+        "f_ge": 1105.6,
+        "sigma_ef": 20,
+        "f_ef": 1062.5,
+        "relax_delay": 400,
+        "pi_ef": 6933,
+        "reset_threshold": 4000,
+        "delta": 45,
+        "alpha": 0.0262
+    }
+}
